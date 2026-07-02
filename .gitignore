@@ -1,0 +1,26 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+*_env/
+**/venv/
+**/.venv/
+**/env/
+**/*_env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PDFs
+*.pdf
+
+# CSV datasets
+*.csv
+
+# OS
+.DS_Store
